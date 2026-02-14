@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OnClick</title>
+</head>
+<body>
+    
+    <!-- option 1 -->
+    <!-- <input type="text">
+
+    <button onclick="console.log('I am rafi')">click</button>
+    <button onclick="console.log(7)">7</button>
+    <button onclick="console.log(152)">152</button> -->
+
+    <!-- option 2 -->
+
+    <button onclick="makeWhite()">Make white</button>
+    <button onclick="makeBlack()">Make black</button>
+    <button onclick="makeGold()">make gold</button>
+    <button onclick="makeRed()">make Red</button>
+    <button onclick="makeGreen()">make Green</button>
+    <button id="make-blue">make Blue</button>
+    <button id="make-orange">make orange</button>
+    <button id="make-lightgreen">make-lightgreen</button>
+
+
+
+    <script>
+
+     document.getElementById('make-lightgreen').addEventListener('click', function(){
+        document.body.style.backgroundColor = 'lightgreen'
+     })
+
+
+    </script>
+
+    <script src="onclick.js"></script>
+</body>
+</html>
