@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Namota</title>
+</head>
+
+<body>
+
+    <h3 id="namota"></h3>
+
+    <input type="text" name="" id="input-text" placeholder="enter your number">
+    <button id="btn-click">click</button>
+
+    <script>
+        document.getElementById('btn-click')
+            .addEventListener("click", function () {
+                // console.log('click');
+                const inputText = document.getElementById('input-text');
+                const number = inputText.value;
+                const newNamota = document.getElementById('namota');
+                for( i = 1; i < 11; i++){
+                    newNamota.innerHTML += (`${number} X ${i} = ${i * number}<br>`);
+                    inputText.value = '';
+
+                }
+
+
+
+                
+                // console.log(newNamota);
+                // console.log(number);
+                
+                
+            })
+    </script>
+</body>
+
+</html>
