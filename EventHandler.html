@@ -22,9 +22,27 @@
     <input id="input-text" placeholder="Your Name" type="text">
     <button id="btn-update-name">Update name</button>
 
+    <h2 id="show-number">your number</h2>
+    <input id="input-number" type="text" placeholder="your number">
+    <button id="btn-update-number">update Number</button>
 
     <script>
 
+        // set 1 addEventListener added in btn
+        document.getElementById('btn-update-number').addEventListener('click', function(){
+            // console.log('btn work');
+            const inputNumber = document.getElementById('input-number');
+                // console.log(inputNumber);
+                const number = inputNumber.value;
+                // console.log(number);
+                const showNumber = document.getElementById('show-number');
+                // console.log(showNumber);
+                showNumber.innerText = number;
+                
+                
+                
+            
+        })
         
      
     </script>

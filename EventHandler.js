@@ -23,5 +23,4 @@
                 // console.log(name);
                 const noName = document.getElementById('no-name');
                 noName.innerText = name;               
-            
         })
