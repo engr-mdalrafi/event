@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recap</title>
+    <style>
+        body{
+            background: rgba(0, 0, 0, 0.623);
+            color: #dddddd;
+        }
+        .comment{
+            margin: 10px;
+            padding: 10px;
+            border: 2px solid #92a32f;
+            border-radius: 10px;
+            background: #272121;
+
+        }
+    </style>
+</head>
+<body>
+
+    <h1>My important comment box</h1>
+    <section>
+        <div id="comment-box">
+            <p class="comment">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quis, eveniet! Placeat, voluptatum tenetur cum impedit accusamus, dignissimos repudiandae sint culpa aut consequatur nobis neque ipsam?</p>
+            <p class="comment">Quod doloremque labore molestiae numquam doloribus repellendus minus. Adipisci assumenda dolorum aspernatur, enim exercitationem quod eveniet eligendi dolore, nulla atque nemo vel quisquam ipsam beatae.</p>
+            <p class="comment">Recusandae ex, minima aspernatur amet sint praesentium eligendi quibusdam eius assumenda debitis nulla dolorum blanditiis a error aut optio reiciendis explicabo aliquam quis cum repellendus?</p>
+        </div>
+
+        <textarea name="" id="input-textarea" cols="50" rows="5"></textarea><br><br>
+        <button id="btn-post">post</button>
+    </section>
+
+
+    <script>
+
+        document.getElementById('btn-post').addEventListener('click', function(){
+            // console.log('click');
+            const inputTextArea = document.getElementById('input-textarea');
+            // console.log(inputTextArea);
+            const newComment= inputTextArea.value;
+            // console.log(newComment);
+            const commentTag = document.createElement('p');
+            commentTag.classList.add('comment')
+            commentTag.innerText = newComment;
+            // console.log(commentTag)
+            const commentBox = document.getElementById('comment-box');
+            commentBox.appendChild(commentTag)
+            inputTextArea.value ='';          
+            
+        })
+
+    </script>
+</body>
+</html>
